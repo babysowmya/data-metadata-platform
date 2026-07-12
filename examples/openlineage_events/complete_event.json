@@ -1,0 +1,17 @@
+{
+  "eventType": "COMPLETE",
+  "eventTime": "2026-07-12T13:20:29+05:30",
+  "run": {
+    "runId": "a397dc5c-aca9-4aac-bc0f-7144645fe55f"
+  },
+  "job": {
+    "namespace": "pipeline",
+    "name": "profile_and_validate_products"
+  },
+  "inputs": [
+    { "namespace": "file", "name": "products_raw_csv" }
+  ],
+  "outputs": [
+    { "namespace": "file", "name": "openfoodfacts_products" }
+  ]
+}
